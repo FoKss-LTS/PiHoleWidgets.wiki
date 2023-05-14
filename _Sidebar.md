@@ -2,7 +2,7 @@
 - [Overview](#home)
   * [Features](#features)
   * [Upcoming features](#upcoming-features)
-- [Donation](#donation)
+- [Donation](#wikidonation)
 - [Installation](#installation)
     * [Pre-Requisites](#pre-requisites)
     * [Configuration](#configuration)
