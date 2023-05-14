@@ -4,15 +4,15 @@ PiHole Widgets is a project I needed to make for my personal needs, and I decide
 It is developed with JavaFX, and uses the framework TilesFX.
 
 
-##### Screen Shots
-###### <ins>Square</ins>
+## Screen Shots
+### <ins>Square</ins>
 ![img_5](https://github.com/foxy999/PiHoleWidgets/assets/7655564/64fbc3d9-965d-48d6-a62d-d849aaf2e38e)
 
 
-###### <ins>Horizontal</ins>
+### <ins>Horizontal</ins>
 ![img_7](https://github.com/foxy999/PiHoleWidgets/assets/7655564/b0aa31e3-a068-40a8-a167-d7ebff00da2a)
 
-### <ins>Features</ins>
+# <ins>Features</ins>
 
 - Live stats from controllers servers.
 - Modern widgets.
@@ -24,7 +24,7 @@ It is developed with JavaFX, and uses the framework TilesFX.
 - Change size to your needs.
 - Simple configuration.
 
-### <ins>Upcoming features</ins>
+# <ins>Upcoming features</ins>
 
 - Support for 2 Pi-Holes.
 - Beautiful Themes.
