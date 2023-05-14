@@ -28,6 +28,6 @@ You can set your Widget size or layout by accessing the Widget configuration pan
 
 Exe is available for **Windows**, for other OS `Gradle run` the project, or you can package it to your needs using `gradle jpackage` or whatever tool suits you.
 
-If you want to close Widget right-click on the Widget and a contextual menu will appear giving you the option to close it or update manually.
+If you want to close the Widget right-click on the Widget's Interface and a contextual menu will appear giving you the option to close it or update manually.
 
 ![img_9](https://github.com/foxy999/PiHoleWidgets/assets/7655564/dda7da3e-48b0-4139-ba7f-0564be99a127)
