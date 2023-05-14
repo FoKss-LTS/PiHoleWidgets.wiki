@@ -1,5 +1,5 @@
 # <ins>Table of contents</ins>
-- [Overview](#overview)
+- [Overview](#home)
   * [Features](#features)
   * [Upcoming features](#upcoming-features)
 - [Support ](#donation)
