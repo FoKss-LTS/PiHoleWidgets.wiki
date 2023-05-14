@@ -1,4 +1,4 @@
-### Pre-Requisites
+# Pre-Requisites
 
 - Java 17+
 - Last version of Pihole.
